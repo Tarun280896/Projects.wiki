@@ -1,6 +1,6 @@
-Predict Happiness Source
+# Predict Happiness Source
  
-A.	Problem Statement
+### A.	Problem Statement
  
 Smile is a corpus more than 100,000 happy moments crowd-sourced via Amazon's Mechanical Turk.
  
@@ -16,17 +16,17 @@ which is typically either of the following 'bonding achievement affection, leisu
 
 Programing environment: Laptop / Python (Sklearn,Keras)/google colab
  
-B.	Data Description
+### B.	Data Description
  
 The training set contains more than 60,000 samples, while your trained model will be tested on more than 40,000
 
 
-samples
-Column Name	Column Description	Column Datatype
-Hmid	id of the person	Int64
-Reflection Period 	The time of happiness	Object
-Cleaned Hm	Happiness Statement Made	Object
-Number sentence	No. of sentences present in the person's
-statement	Int64
-Predicted Category	Source of happiness	object
+### samples(table)
+* Column Name	Column Description	Column Datatype
+* Hmid	id of the person	Int64
+* Reflection Period 	The time of happiness	Object
+* Cleaned Hm	Happiness Statement Made	Object
+* Number sentence	No. of sentences present in the person's
+* statement	Int64
+* Predicted Category	Source of happiness	object
 
